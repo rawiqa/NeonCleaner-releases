@@ -1,2 +1,3 @@
-# NeonCleaner-releases
-APK-сборки приложения NEON CLEANER
+# NEON CLEANER
+
+Тестовые APK приложения. Автор: Александр Митин.
